@@ -1,0 +1,103 @@
+{
+  "version": "v3.2-bugfixed-objective",
+  "hivemind_window_cn": 600,
+  "external_sources": {
+    "human_forum_eval": 169,
+    "human_coig_eval": 399,
+    "arena_ai_pure_prose_all7": 184
+  },
+  "pure_prose_6": {
+    "features": [
+      "sent_len_cv",
+      "prose_para_cv",
+      "long_sent_ratio",
+      "commas_per_sent",
+      "translationese_1k",
+      "binary_1k"
+    ],
+    "mu": [
+      0.562495,
+      0.442451,
+      0.200129,
+      1.844686,
+      1.831969,
+      0.428864
+    ],
+    "sd": [
+      0.152528,
+      0.233131,
+      0.179162,
+      0.836252,
+      2.166438,
+      0.958093
+    ],
+    "weights": [
+      0.573686,
+      0.231808,
+      0.22223,
+      0.339238,
+      -0.440159,
+      -0.120603
+    ],
+    "bias": 0.307353,
+    "human_ref_prob": 62.1944
+  },
+  "hivemind_human_40": {
+    "style_cos": {
+      "mean": 0.88092,
+      "std": 0.03011
+    },
+    "style_disp": {
+      "mean": 22.38754,
+      "std": 2.04324
+    },
+    "trigram_overlap_pct": {
+      "mean": 0.10861,
+      "std": 0.01883
+    }
+  },
+  "slop_5_human": {
+    "binary_1k": {
+      "mean": 0.2371,
+      "std": 0.5011
+    },
+    "hedging_ext_1k": {
+      "mean": 0.2822,
+      "std": 0.6138
+    },
+    "short_quote_1k": {
+      "mean": 2.5017,
+      "std": 3.9446
+    },
+    "coinage_1k": {
+      "mean": 0.3104,
+      "std": 1.6588
+    },
+    "translationese_1k": {
+      "mean": 1.696,
+      "std": 1.742
+    }
+  },
+  "format_5_human": {
+    "list_ratio": {
+      "mean": 0.0478,
+      "std": 0.1341
+    },
+    "bold_1k": {
+      "mean": 0.573,
+      "std": 2.8701
+    },
+    "body_heading_rate": {
+      "mean": 0.0722,
+      "std": 0.259
+    },
+    "has_hr": {
+      "mean": 0.0053,
+      "std": 0.0725
+    },
+    "colon_lead_ratio": {
+      "mean": 0.0464,
+      "std": 0.1108
+    }
+  }
+}
